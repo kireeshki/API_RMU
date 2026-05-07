@@ -1,0 +1,26 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Файлы Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Файлы окружения и секреты
+.env
+.env.local
+
+# Логи
+*.log
+
+# Редакторы
+.vscode/
+.idea/
+
+# Alembic (если не хотите версионировать миграции — опционально)
+# alembic/versions/
+
+# Render (служебные файлы)
+.render/
